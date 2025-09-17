@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\bin\Debug\net8.0\Answer10.exe
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\bin\Debug\net8.0\Answer10.deps.json
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\bin\Debug\net8.0\Answer10.runtimeconfig.json
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\bin\Debug\net8.0\Answer10.dll
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\bin\Debug\net8.0\Answer10.pdb
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.AssemblyInfo.cs
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.dll
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\refint\Answer10.dll
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.pdb
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\Answer10.genruntimeconfig.cache
+C:\Users\hp\source\repos\Week4 Assessment\Week4Assessment\Answer10\obj\Debug\net8.0\ref\Answer10.dll
